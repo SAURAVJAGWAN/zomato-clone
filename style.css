@@ -6,6 +6,7 @@
 
 body{
     background-color: #f4f4f4;
+    margin-top: 0px;
 }
 
 .container{
@@ -38,3 +39,24 @@ img{
     font-weight: bolder;
 }
 
+.head{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    background-color: rgb(209, 206, 206);
+    position: fixed;
+    top: 0;
+}
+
+.head button{
+     margin-top: 5px;
+    padding: 10px;
+     margin-bottom: 5px;
+    font-size: 30px;
+    border-radius: 6px;
+}
+
+button:hover{
+    cursor: pointer;
+}

@@ -1376,3 +1376,31 @@ containers.appendChild(root);
 
 app(restaurant);
 
+const rating = document.querySelector('.r')
+const low = document.querySelector('.l')
+const high = document.querySelector('.h');
+const alc = document.querySelector('.a'); 
+
+high.addEventListener('click',()=>{
+    const answer =  restaurant.sort((a,b)=>b.price_for_two-a.price_for_two);
+    document.querySelector('.container').replaceChildren();
+    app(answer);
+})
+
+low.addEventListener('click',()=>{
+    const answer =  restaurant.sort((a,b)=>a.price_for_two-b.price_for_two);
+    document.querySelector('.container').replaceChildren();
+    app(answer);
+})
+
+alc.addEventListener('click',()=>{
+    let answer = restaurant.filter((obj)=>obj.alcohol);
+    document.querySelector('.container').replaceChildren();
+    app(answer);
+})
+
+rating.addEventListener('click',()=>{
+    let answer = restaurant.filter(obj=>obj.rating>=4.0);
+    document.querySelector('.container').replaceChildren();
+    app(answer);
+})
